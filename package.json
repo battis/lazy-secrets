@@ -28,7 +28,7 @@
     "release": "run-s release:*",
     "release:version": "commit-and-tag-version --noBumpWhenEmptyChanges",
     "release:git": "git push --follow-tags",
-    "release:login": "pnpm login",
+    "release:login": "require-pnpm-auth battis",
     "release:publish": "pnpm publish --access public --publish-branch typescript"
   },
   "dependencies": {
@@ -38,6 +38,7 @@
   "devDependencies": {
     "@battis/commit": "^0.0.12",
     "@battis/eslint": "^3.0.10",
+    "@battis/monorepo": "^1.1.1",
     "@battis/prettier": "^2.0.13",
     "@tsconfig/node-lts": "^24.0.1",
     "@types/node": "^24.19.5",
