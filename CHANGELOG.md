@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## [1.1.3](https://github.com/battis/lazy-secrets/compare/ts/1.1.2...ts/1.1.3) (2026-12-12)
+
+### Bug Fixes
+
+* bump to @google-cloud/secret-manager@8 ([b99ae11](https://github.com/battis/lazy-secrets/commit/b99ae118cc94c79373ffd1d9860f8ab3fa6d7180))
+
 ## [1.1.2](/github.com/battis/lazy-secrets/compare/ts/1.1.1...ts/1.1.2) (2026-08-29)
 
 ### Bug Fixes
