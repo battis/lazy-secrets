@@ -32,19 +32,19 @@
     "release:publish": "pnpm publish --access public --publish-branch typescript"
   },
   "dependencies": {
-    "@battis/typescript-tricks": "^0.8.6",
-    "@google-cloud/secret-manager": "^7.0.0"
+    "@battis/typescript-tricks": "^0.8.12",
+    "@google-cloud/secret-manager": "^8.1.0"
   },
   "devDependencies": {
-    "@battis/commit": "^0.0.10",
-    "@battis/eslint": "^3.0.7",
-    "@battis/prettier": "^2.0.11",
+    "@battis/commit": "^0.0.12",
+    "@battis/eslint": "^3.0.10",
+    "@battis/prettier": "^2.0.13",
     "@tsconfig/node-lts": "^24.0.1",
-    "@types/node": "^24.13.3",
-    "commit-and-tag-version": "^13.1.2",
-    "del-cli": "^7.0.0",
+    "@types/node": "^24.19.5",
+    "commit-and-tag-version": "^13.6.0",
+    "del-cli": "^8.0.1",
     "npm-run-all": "^4.1.5",
     "typescript": "^6.0.3"
   },
-  "packageManager": "pnpm@11.17.0+sha512.cca3cea332ad254bb84145f966d19f4879615210346fc92c79a047f23a0d7b3cca3c3792f0076ba1f1831d277efbcf0a9119b31a9a60eca7fb3d6231f331ef72"
+  "packageManager": "pnpm@12.29.0+sha512.deae9ae2928a517c74b622f46829a861265c024d8a26f0900d551a894f026951b8c3a8bfa09cccda152d354adae29fdea33667f67ad6b19c079450a5239a2871"
 }
