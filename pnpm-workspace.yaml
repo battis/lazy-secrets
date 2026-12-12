@@ -1,9 +1,8 @@
 allowBuilds:
   protobufjs: false
 minimumReleaseAgeExclude:
-  - '@battis/prettier@2.0.13'
+  - '@battis/*'
 publicHoistPattern:
   - '*eslint*'
   - '*prettier*'
-  - '@commitlint/*'
   - commit-and-tag-version
